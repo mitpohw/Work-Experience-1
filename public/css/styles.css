@@ -247,7 +247,9 @@ img {
     margin-left: 8px;
     padding: 8px 16px;
   }
+}
 
+@media (max-width: 1024px) {
   .hero-inner {
     flex-direction: column;
     gap: 32px;
@@ -261,6 +263,7 @@ img {
 
 @media (max-width: 768px) {
   .site-header--home .container {
+    padding: 16px 0;
     flex-wrap: wrap;
   }
 
