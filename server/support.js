@@ -16,3 +16,7 @@ function sendToSupport(submission) {
 }
 
 module.exports = { sendToSupport };
+
+function sendToSupport(submission) {
+  const entry = { ...submission, receivedAt: new Date().toISOString() };
+    
